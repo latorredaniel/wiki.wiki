@@ -1,6 +1,6 @@
 Archivos:
 
-[docker-compose.build.yml](docker-compose.build.yml)
+[docker-compose.build.yml](https://github.com/latorredaniel/wiki/blob/main/docker-compose.build.yml)
 
 [Creacion de Wordpress](docker-compose.override.yml)
 
