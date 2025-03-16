@@ -15,3 +15,21 @@ Comandos Docker-Compose
 4. Docker Compose para instalacion sólo Kafka
 
    docker-compose -f docker-compose.eda.yml up -d
+
+5. Conectandose al contenedor en Docker
+
+   docker exec -it [container-name] bash
+
+   docker exec -it [nombre-del-contenedor] bash
+
+   2.1 Podrias ejecutar el siguiente comando para identificar el nombre del contenedor
+
+       docker ps
+
+   2.2 Example: 
+
+       docker exec -it kafka-obsidiandynamics-kafka-ui-stack-kafka-1 bash
+
+       docker exec -it wordpress-docker-kafka-1 bash
+
+       docker exec -it docker-kafka-1 bash
