@@ -1,3 +1,11 @@
+Archivos:
+
+docker-compose.build.yml 
+
+[Creacion de Wordpress](docker-compose.override.yml)
+
+***
+
 Comandos Docker-Compose
 
 1. Validación:
