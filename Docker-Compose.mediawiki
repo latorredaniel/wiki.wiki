@@ -1,14 +1,14 @@
-### Comandos Docker-Compose
+Comandos Docker-Compose
 
-1. Validación:**
+1. Validación:
 
    docker-compose -f docker-compose.yml -f docker-compose.override.yml config
 
-2. Utiliza el comando** permite ejecutar los servicios definidos en ambos archivos (docker-compose.yml y docker-compose.override.yml) de manera simultánea:
+2. Utiliza el comando permite ejecutar los servicios definidos en ambos archivos (docker-compose.yml y docker-compose.override.yml) de manera simultánea:
 
    docker-compose -f docker-compose.yml -f docker-compose.override.yml up -d
 
-3. Ejemplo Docker Compose para Microservicios .NET Core** docker-compose.build.yml
+3. Ejemplo Docker Compose para Microservicios .NET Core docker-compose.build.yml
 
    docker-compose -f docker-compose.yml -f docker-compose.override.yml -f docker-compose.build.yml up -d
 
