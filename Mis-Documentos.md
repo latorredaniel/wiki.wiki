@@ -1,11 +1,11 @@
 ## Microservices Nomenclature
-**Artifact Name** <br>
-ms-[business-domain]-[service-domain]-[layer] <br>
-ms-apm-aplicaciones-b
-
 **General Project** <br>
 pe.com.anthus.[business-domain] <br>
 pe.com.anthus.apm
+
+**Artifact Name** <br>
+ms-[business-domain]-[service-domain]-[layer] <br>
+ms-apm-aplicaciones-b
 
 **Specific Microservice** <br>
 pe.com.anthus.[business-domain].[service-domain] <br>
