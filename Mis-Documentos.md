@@ -1,7 +1,6 @@
-**Artifact Name**
-
-example: <br>
-ms_apm_aplicaciones_b
+**Artifact Name** <br>
+ms-[business-domain]-[service-domain]-[layer] <br>
+ms-apm-aplicaciones-b
 
 **General Project** <br>
 pe.com.anthus.[business-domain] <br>
