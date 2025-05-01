@@ -33,7 +33,7 @@ mv opensearch-2.19.2 /opt/opensearch
 nano /opt/opensearch/config/opensearch.yml
 ```
 
-Modifica los parámetros según tus necesidades, por ejemplo:
+**Modifica los parámetros según tus necesidades, por ejemplo:**
 
 ```
 # Configuración de red
@@ -51,22 +51,22 @@ cluster.name: "opensearch-cluster"
 discovery.type: single-node
 ```
 
+**Guarda los cambios (CTRL+X, Y, Enter)**
 
-## Guarda los cambios (CTRL+X, Y, Enter).
-
-## Iniciar OpenSearch
-
+**5. Iniciar OpenSearch**
 ```
 cd /opt/opensearch
+```
+```
 ./bin/opensearch
 ```
 
-## Verificar que OpenSearch está corriendo
-
+**Verificar que OpenSearch está corriendo**
+```
 curl http://localhost:9200
+```
 
 Si ves información sobre OpenSearch, ¡todo está funcionando! 🚀
-
 Si necesitas más detalles, puedes revisar la [documentación oficial](https://docs.opensearch.org/docs/latest/install-and-configure/install-
 opensearch/tar/) 
 
