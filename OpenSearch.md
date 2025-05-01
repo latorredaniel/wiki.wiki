@@ -52,7 +52,7 @@ plugins.security.disabled: true  # Desactiva la seguridad para pruebas (no recom
 
 ## Iniciar OpenSearch
 
-cd /usr/local/opensearch
+cd /opt/opensearch
 
 `./bin/opensearch`
 
