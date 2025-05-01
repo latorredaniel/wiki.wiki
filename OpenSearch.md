@@ -16,6 +16,10 @@ opensearch-2.19.2-linux-arm64.tar.gz
 
 `mv opensearch-2.19.2 /usr/local/opensearch`
 
+o
+
+`mv opensearch-2.19.2 /opt/opensearch`
+
 ## Configurar OpenSearch
 Edita el archivo de configuración:
 
