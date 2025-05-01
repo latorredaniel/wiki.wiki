@@ -31,6 +31,22 @@ Edita el archivo de configuración:
 
 `http.port: 9200`
 
+# Configuración de red
+network.host: 0.0.0.0
+http.port: 9200
+
+# Seguridad
+plugins.security.disabled: true  # Desactiva la seguridad para pruebas (no recomendado en producción)
+
+# Configuración de memoria y rendimiento
+node.name: "opensearch-node1"
+cluster.name: "opensearch-cluster"
+
+# Descubrimiento de nodos
+discovery.type: single-node
+
+
+
 Guarda los cambios (CTRL+X, Y, Enter).
 
 ## Iniciar OpenSearch
