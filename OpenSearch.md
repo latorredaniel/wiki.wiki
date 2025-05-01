@@ -33,8 +33,9 @@ o
 `http.port: 9200`
 
 ### Seguridad
-
+```
 plugins.security.disabled: true  # Desactiva la seguridad para pruebas (no recomendado en producción)
+```
 
 ### Configuración de memoria y rendimiento
 
