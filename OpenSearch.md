@@ -6,11 +6,11 @@
 
 `ls`
 
-opensearch-2.19.2-linux-arm64.tar.gz
+opensearch-2.19.2-linux-x64.tar.gz
 
 ## Descomprimir
 
-`tar -xvf opensearch-2.19.2-linux-arm64.tar.gz`
+`tar -xvf opensearch-2.19.2-linux-x64.tar.gz`
 
 ## Mover OpenSearch a una ubicación adecuada
 
