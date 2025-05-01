@@ -52,10 +52,10 @@ plugins.security.disabled: true  # Desactiva la seguridad para pruebas (no recom
 
 ## Iniciar OpenSearch
 
+```
 cd /opt/opensearch
-
-`./bin/opensearch`
-
+./bin/opensearch
+```
 
 ## Verificar que OpenSearch está corriendo
 
