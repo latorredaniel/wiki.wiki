@@ -22,7 +22,7 @@ o
 
 ## Configurar OpenSearch: Edita el archivo de configuración:
 
-`nano /usr/local/opensearch/config/opensearch.yml`
+`nano /opt/opensearch/config/opensearch.yml`
 
 ### Modifica los parámetros según tus necesidades, por ejemplo:
 
