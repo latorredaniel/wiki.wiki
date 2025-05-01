@@ -20,34 +20,35 @@ o
 
 `mv opensearch-2.19.2 /opt/opensearch`
 
-## Configurar OpenSearch
-Edita el archivo de configuración:
+## Configurar OpenSearch: Edita el archivo de configuración:
 
 `nano /usr/local/opensearch/config/opensearch.yml`
 
-## Modifica los parámetros según tus necesidades, por ejemplo:
+### Modifica los parámetros según tus necesidades, por ejemplo:
+
+### Configuración de red
 
 `network.host: 0.0.0.0`
 
 `http.port: 9200`
 
-# Configuración de red
-network.host: 0.0.0.0
-http.port: 9200
+### Seguridad
 
-# Seguridad
 plugins.security.disabled: true  # Desactiva la seguridad para pruebas (no recomendado en producción)
 
-# Configuración de memoria y rendimiento
-node.name: "opensearch-node1"
-cluster.name: "opensearch-cluster"
+### Configuración de memoria y rendimiento
 
-# Descubrimiento de nodos
-discovery.type: single-node
+`node.name: "opensearch-node1"`
 
+`cluster.name: "opensearch-cluster"`
 
+### Descubrimiento de nodos
 
-Guarda los cambios (CTRL+X, Y, Enter).
+`discovery.type: single-node`
+
+***
+
+## Guarda los cambios (CTRL+X, Y, Enter).
 
 ## Iniciar OpenSearch
 
