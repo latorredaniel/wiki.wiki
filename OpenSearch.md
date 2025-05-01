@@ -42,6 +42,7 @@ http.port: 9200`
 
 # Seguridad
 plugins.security.disabled: true  # Desactiva la seguridad para pruebas (no recomendado en producción)
+plugins.security.ssl.http.enabled: false
 
 # Configuración de memoria y rendimiento
 node.name: "opensearch-node1"
