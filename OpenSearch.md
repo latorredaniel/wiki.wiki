@@ -71,3 +71,28 @@ Si ves información sobre OpenSearch, ¡todo está funcionando! 🚀
 Si necesitas más detalles, puedes revisar la [documentación oficial](https://docs.opensearch.org/docs/latest/install-and-configure/install-
 opensearch/tar/) 
 
+
+***
+
+```
+sudo service opensearch start
+ps aux | grep opensearch
+/opt/opensearch/bin/opensearch &
+
+```
+**Generar Certificado**
+```
+openssl req -new -x509 -sha256 -days 365 -nodes -out /opt/opensearch/config/root-ca.pem -keyout /opt/opensearch/config/root-ca-key.pem -subj "/CN=Root CA"
+
+ls -l /opt/opensearch/config/root-ca.pem /opt/opensearch/config/root-ca-key.pem
+
+sudo chmod 644 /opt/opensearch/config/root-ca.pem
+sudo chmod 644 /opt/opensearch/config/root-ca-key.pem
+sudo chown opensearch:opensearch /opt/opensearch/config/root-ca.pem
+sudo chown opensearch:opensearch /opt/opensearch/config/root-ca-key.pem
+
+```
+```
+openssl req -new -x509 -sha256 -days 365 -nodes -out /opt/opensearch/config/esnode.pem -keyout /opt/opensearch/config/esnode-key.pem -subj "/CN=esnode"
+
+```
