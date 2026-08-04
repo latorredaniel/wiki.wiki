@@ -32,4 +32,32 @@
     
     git pull origin main
     
+#-------------------------------------------------------------------------------------------------------------
+
+# Git Workflow
+
+## Desarrollo
+
+```bash
+git checkout feature
+git pull origin feature
+
+git status
+git add .
+git commit -m "Descripción del cambio"
+git push origin feature
+```
+
+## Publicación
+
+```bash
+git checkout main
+git pull origin main
+
+git merge feature
+
+git push origin main
+
+git checkout feature
+```
 
