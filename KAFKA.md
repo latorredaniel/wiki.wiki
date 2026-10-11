@@ -5,7 +5,7 @@ Docker Compose KAFKA
 
 1.- Instalar kafka en Docker-Compose
 
-    docker-compose -f docker-compose.eda.yml up -d
+    docker compose -f docker-compose.eda.yml up -d
 
 2.- Conectandose al contenedor en Docker
 
